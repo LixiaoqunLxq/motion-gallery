@@ -74,7 +74,7 @@ def main():
     for sheet in ('demos', 'uiverse'):
         run('node_modules/.bin/tailwindcss', '-i', f'build/{sheet}.css',
             '-o', f'dist/assets/{sheet}.css', '--minify')
-    marker.write_text('1.0.0\n')
+    marker.write_text(json.loads((ROOT/'package.json').read_text())['version'] + '\n')
     print('Gallery ready. Run npm start.')
 
 if __name__ == '__main__':

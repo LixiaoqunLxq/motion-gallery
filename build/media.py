@@ -1,7 +1,7 @@
 import concurrent.futures, hashlib, json, pathlib, re, subprocess
 from urllib.parse import urlparse
 base=pathlib.Path('dist/assets/media')
-base.mkdir(exist_ok=True)
+base.mkdir(parents=True, exist_ok=True)
 hosts={'64.media.tumblr.com','cdn.cosmos.so','i.pinimg.com','i.scdn.co','images.beta.cosmos.so','m.media-amazon.com'}
 urls=sorted({u for p in pathlib.Path('sources/mp/app/docs').rglob('*.tsx') for u in re.findall(r'https?://[^\s"\'<>\x60)]+',p.read_text()) if urlparse(u).hostname in hosts})
 def fetch(url):

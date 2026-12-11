@@ -40,7 +40,7 @@
     "tailwind-merge": "latest",
     "tailwindcss": "^4"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "scripts": {
     "build": "python3 scripts/build.py",
