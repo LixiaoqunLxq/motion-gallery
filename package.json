@@ -1,0 +1,52 @@
+{
+  "name": "motion-gallery",
+  "private": true,
+  "dependencies": {
+    "@base-ui/react": "latest",
+    "@floating-ui/react": "latest",
+    "@hugeicons/core-free-icons": "latest",
+    "@hugeicons/react": "latest",
+    "@nanostores/react": "latest",
+    "@number-flow/react": "latest",
+    "@radix-ui/react-dropdown-menu": "latest",
+    "@radix-ui/react-label": "latest",
+    "@radix-ui/react-slider": "latest",
+    "@radix-ui/react-slot": "latest",
+    "@radix-ui/react-tabs": "latest",
+    "@radix-ui/react-tooltip": "latest",
+    "@shadcn/react": "latest",
+    "@tailwindcss/cli": "^4",
+    "class-variance-authority": "latest",
+    "clsx": "latest",
+    "cn": "latest",
+    "embla-carousel": "latest",
+    "embla-carousel-react": "latest",
+    "esbuild": "latest",
+    "input-otp": "latest",
+    "lucide-react": "^0.468.0",
+    "motion": "latest",
+    "nanostores": "latest",
+    "next-themes": "latest",
+    "playwright-core": "latest",
+    "radix-ui": "latest",
+    "react": "latest",
+    "react-aria-components": "latest",
+    "react-dom": "latest",
+    "react-is": "^19.3.1",
+    "react-use-measure": "latest",
+    "recharts": "latest",
+    "shiki": "latest",
+    "sonner": "latest",
+    "tailwind-merge": "latest",
+    "tailwindcss": "^4"
+  },
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "start": "node serve.cjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

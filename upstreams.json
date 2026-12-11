@@ -1,0 +1,26 @@
+{
+  "animate": {
+    "repo": "imskyleen/animate-ui",
+    "commit": "5b7cd267e4da2bc0a62d22acce11b00a4205e1c4"
+  },
+  "mp": {
+    "repo": "ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda"
+  },
+  "uv": {
+    "repo": "uiverse-io/galaxy",
+    "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41"
+  },
+  "icons": {
+    "repo": "pqoqubbw/icons",
+    "commit": "0f9920917a5d45d1d263299d56f9015c69c21b70"
+  },
+  "numbers": {
+    "repo": "barvian/number-flow",
+    "commit": "c5906cf35c86583e756a6b91e043291c10b416e0"
+  },
+  "sonner": {
+    "repo": "emilkowalski/sonner",
+    "commit": "8e4662b39255120b62138312058f5d77c0139a5e"
+  }
+}

@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+sources/
+dist/
+build/entries.json
+build/media.json
+build/*.css
+__pycache__/
